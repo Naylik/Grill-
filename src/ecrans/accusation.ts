@@ -55,7 +55,7 @@ function fenetreAccuser(): string {
     <p class="proces-titre">GRILLÉ ?</p>
     <p class="aide gauche">Qui est en train de faire une mission ? Sa <strong>mission principale</strong> ou sa <strong>mission flash</strong> du jeu en cours : les deux comptent. Écris ce que tu crois qu’il ou elle fait ; seul l’accusé verra si tu as raison.</p>
     <div class="options deux">${autres.map((u) => `<button class="option ${cible === u ? 'actif rose' : ''}" data-action="choisirAccuse" data-valeur="${u}">${nom(u)}</button>`).join('')}</div>
-    <label class="champ"><span>Sa mission (grosse ou flash), à ton avis</span>
+    <label class="champ"><span>Sa mission (principale ou flash), à ton avis</span>
       <textarea name="accusation" rows="3" maxlength="160" placeholder="Il essaie de me faire dire « franchement »…">${esc(brouillons.accusation ?? '')}</textarea></label>
     <p class="aide gauche">${enVolonte()
       ? '<strong>Vu juste</strong> : sa mission est ratée. Une accusation par manche.'

@@ -555,3 +555,5 @@ Ouvre plusieurs fenêtres de navigation privée : chacune compte comme un joueur
 - 28/11/2026 · Dessin à la chaîne : chaque devinette se juge 👍 Bien deviné ou 👎 Raté, et « Valider mon vote » reste
   grisé tant que tout n'est pas jugé et que le dessin le plus drôle n'est pas choisi (le bouton dit ce qui manque).
   À la fin du chrono, le vote part quand même avec ce qui est fait.
+- 11/12/2026 · Accusation (bouton GRILLÉ !) : « Sa mission (grosse ou flash) » devient « Sa mission (principale ou flash) »,
+  dernier oubli du changement de vocabulaire du 27/11 (repéré en refaisant la présentation du concept).
